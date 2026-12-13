@@ -1,17 +1,29 @@
-Sales Performance Dashboard -Q4 2025 
-Overview
-Interactive Excel dashboard analyzing Q4 2025 sales performance.
+# Sales Performance Dashboard | Excel
 
- Key Metrics
+## Overview
+An interactive Excel dashboard analyzing sales performance from September to December 2025, focusing on revenue trends, order volume, and product performance.
+
+## Key Metrics
 - Total Revenue: $622,458
-- Number of Orders: 346
+- Total Orders: 346
 - Average Order Value: $1,799
-- Repeat Rate: 135%
 
-Dashboard Preview
+## Key Findings
+- December recorded the highest monthly revenue.
+- Revenue increased approximately sixfold between September and December.
+- Product-level analysis identified the leading revenue contributors.
+
+## Tools & Skills
+- Microsoft Excel
+- PivotTables
+- KPI Calculations
+- Data Visualization
+- Sales Performance Analysis
+
+## Dashboard Preview
 ![Sales Dashboard](Dashboard.png)
 
-Tools Used
-- Microsoft Excel
-- Pivot Tables
-- KPI calculations using formulas
+## Dataset
+Synthetic sales data used for portfolio purposes.
+
+
